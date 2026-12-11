@@ -1,31 +1,13 @@
-import java.util.ArrayList;
+public class Admin extends User {
 
-public class Admin {
-    private String name;
-
-
-    private void addNew() {
-
+    public Admin(int id, String username, String fullName) {
+        super(id, username, fullName);
     }
 
-    private void editEquipment() {
-
+    @Override
+    public String getRole() {
+        return "admin";
     }
 
-    private ArrayList<Equipment> viewRecords() {
-        return null;
-    }
 
-    private void removeItem() {
-
-    }
-
-    private ArrayList<String> checkActivity(Equipment item) {
-        return null;
-
-    }
-
-    private void viewBorrowerInfo(Customer customer) {
-
-    }
 }

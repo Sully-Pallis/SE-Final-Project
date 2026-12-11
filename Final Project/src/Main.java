@@ -1,5 +1,3 @@
-import java.sql.Connection;
-
 public class Main {
 
     public void main(String[] args) {
