@@ -45,7 +45,7 @@ public class View {
         loginUsernameField = new JTextField(15);
         loginPasswordField = new JPasswordField(15);
         loginButton = new JButton("Log In");
-        showRegisterButton = new JButton("Back to Login");
+        showRegisterButton = new JButton("Create an Account");
 
         registerNameField = new JTextField(15);
         registerUsernameField = new JTextField(15);
@@ -124,7 +124,7 @@ public class View {
 
     private JPanel buildCustomerPanel() {
         JPanel availableTab = new JPanel(new BorderLayout());
-        availableTab.add(new JScrollPane(availableTab), BorderLayout.CENTER);
+        availableTab.add(new JScrollPane(availableTable), BorderLayout.CENTER);
         JPanel checkoutRow = new JPanel();
         checkoutRow.add(new JLabel("Return by (yyyy-mm-dd):"));
         checkoutRow.add(returnDateField);

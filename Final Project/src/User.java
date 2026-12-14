@@ -1,3 +1,6 @@
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+
 public abstract class User {
 
     private int id;
@@ -23,6 +26,8 @@ public abstract class User {
     public String getFullName() {
         return fullName;
     }
+
+    public abstract void prepareInsertStatement(PreparedStatement ps, String password) throws SQLException;
 
     @Override
     public String toString() {
